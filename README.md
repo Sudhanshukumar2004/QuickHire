@@ -1,6 +1,6 @@
-# Uber-Labour (Workify)
+# # QuickHire
 
-Workify is a full-stack on-demand labour marketplace built with the MERN stack. It connects users who need skilled help with verified workers, supports real-time task updates, live tracking, OTP-based arrival verification, and review/report handling.
+QuickHire is a full-stack labour marketplace built with the MERN stack. It connects users with verified workers for real-time task hiring and management. The platform includes live tracking, OTP verification, task updates, secure authentication, and review/report features. Workers can manage tasks, profiles, and work history through a dedicated dashboard.
 
 ---
 
